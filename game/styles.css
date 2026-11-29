@@ -1,0 +1,45 @@
+/* Lullock — calm dusk palette, system fonts only, no network. */
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; overflow: hidden; background: #1a2340; }
+body { font-family: Georgia, "Times New Roman", serif; color: #e8e4d8; }
+#stage { position: fixed; inset: 0; }
+#game { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: default; }
+#title { position: absolute; top: 18px; left: 0; right: 0; text-align: center; pointer-events: none; }
+#title h1 {
+  margin: 0; font-size: 34px; font-weight: 400; letter-spacing: 0.35em;
+  text-indent: 0.35em; color: #f2ead2; text-shadow: 0 1px 12px rgba(0, 0, 0, 0.45);
+}
+#title p { margin: 2px 0 0; font-size: 15px; font-style: italic; color: #c9c2ae; letter-spacing: 0.08em; }
+#sound {
+  position: absolute; top: 20px; right: 22px; z-index: 3;
+  background: rgba(20, 28, 58, 0.55); color: #ddd6bf; border: 1px solid rgba(221, 214, 191, 0.45);
+  border-radius: 999px; padding: 8px 16px; font: inherit; font-size: 14px; cursor: pointer;
+}
+#sound:hover { background: rgba(40, 50, 90, 0.7); }
+#hint {
+  position: absolute; left: 0; right: 0; bottom: 96px; text-align: center;
+  margin: 0; font-size: 15px; line-height: 1.6; color: #b9bfae; pointer-events: none;
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.5);
+}
+#mood {
+  position: absolute; left: 0; right: 0; bottom: 46px; text-align: center;
+  margin: 0; font-size: 21px; font-style: italic; letter-spacing: 0.14em; color: #e6ddc2;
+  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.55); pointer-events: none;
+}
+#breath {
+  position: absolute; left: 0; right: 0; top: 74%; text-align: center; margin: 0;
+  font-size: 44px; font-weight: 400; letter-spacing: 0.22em; text-indent: 0.22em; color: #f4ecd4;
+  text-shadow: 0 2px 18px rgba(0, 0, 0, 0.6); pointer-events: none;
+}
+#breath-count {
+  position: absolute; left: 0; right: 0; top: calc(74% + 62px); text-align: center; margin: 0;
+  font-size: 17px; letter-spacing: 0.3em; color: #c9c2ae; pointer-events: none;
+}
+#ending { position: absolute; left: 0; right: 0; top: 72%; text-align: center; }
+#goodnight { margin: 0 0 22px; font-size: 46px; letter-spacing: 0.18em; color: #f4ecd4; text-shadow: 0 2px 18px rgba(0, 0, 0, 0.6); }
+#again {
+  background: rgba(20, 28, 58, 0.55); color: #f2ead2; border: 1px solid rgba(242, 234, 210, 0.6);
+  border-radius: 999px; padding: 12px 28px; font: inherit; font-size: 17px; cursor: pointer;
+}
+#again:hover { background: rgba(40, 50, 90, 0.75); }
+#status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }

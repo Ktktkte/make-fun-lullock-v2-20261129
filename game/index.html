@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lullock — the tide-pool moon puzzle</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" aria-label="Lullock: drag the moon-glass tiles into waxing order around the moon"></canvas>
+  <header id="title">
+    <h1>Lullock</h1>
+    <p>the tide-pool moon puzzle</p>
+  </header>
+  <button id="sound" type="button" aria-label="Toggle sound">sound · on</button>
+  <p id="hint">Drag a tile around the ring — or tap two tiles to swap them.<br>Place them in waxing order, starting at the top, going clockwise.</p>
+  <p id="mood" role="status" aria-live="polite">dusk …</p>
+  <p id="breath" hidden>breathe in</p>
+  <p id="breath-count" hidden>1 · 2 · 3 · 4</p>
+  <div id="ending" hidden>
+    <p id="goodnight">Goodnight.</p>
+    <button id="again" type="button">Begin again</button>
+  </div>
+  <p id="status" role="status" aria-live="polite"></p>
+</main>
+<script src="./app.js"></script>
+</body>
+</html>
